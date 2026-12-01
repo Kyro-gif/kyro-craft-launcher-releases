@@ -1,0 +1,6 @@
+{
+  "name": "Kyro Craft Launcher",
+  "description": "Custom Minecraft desktop launcher migrated from Python to Node.js and Electron with live interactive preview and Electron bundle export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

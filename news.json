@@ -1,0 +1,11 @@
+{
+  "items": [
+    {
+      "id": "welcome-to-kyro-news",
+      "title": "Welcome to Kyro Craft News",
+      "category": "Notice",
+      "date": "2026-11-28",
+      "summary": "Launcher updates, events, and announcements will appear here. Update this news.json file to publish a new item."
+    }
+  ]
+}
